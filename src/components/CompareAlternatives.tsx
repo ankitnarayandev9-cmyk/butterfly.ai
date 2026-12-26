@@ -39,7 +39,7 @@ export default function CompareAlternatives() {
 
     try {
       const response = await fetch(
-        "http://127.0.0.1:8000/compare-alternatives",
+        "https://butterfly-ai-bv5t.onrender.com/compare-alternatives",
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },

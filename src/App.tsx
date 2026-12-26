@@ -77,7 +77,7 @@ function App() {
 
     try {
       const response = await fetch(
-        "http://127.0.0.1:8000/analyze-decision",
+        "https://butterfly-ai-bv5t.onrender.com/analyze-decision",
         {
           method: "POST",
           headers: {
